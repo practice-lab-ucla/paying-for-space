@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Paying for Space: Incentive-Aware Motion Planning for Multi-Agent Collision Avoidance"
+authors:
+  - family-names: Chakrabarti
+    given-names: Debajyoti
+  - family-names: Dixit
+    given-names: Anushri
+license: MIT
+version: 1.0.0
+preferred-citation:
+  type: conference-paper
+  title: "Paying for Space: Incentive-Aware Motion Planning for Multi-Agent Collision Avoidance"
+  authors:
+    - family-names: Chakrabarti
+      given-names: Debajyoti
+    - family-names: Dixit
+      given-names: Anushri
+  collection-title: "IEEE Conference on Decision and Control (CDC)"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.23256"

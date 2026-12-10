@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paying-for-space"
+version = "1.0.0"
+description = "Incentive-aware motion planning for multi-agent collision avoidance (CDC 2026)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Debajyoti Chakrabarti" },
+  { name = "Anushri Dixit" },
+]
+requires-python = ">=3.10"
+dependencies = [
+  "casadi>=3.6",
+  "numpy",
+  "scipy",
+  "matplotlib",
+  "cvxpy",
+  "osqp",
+  "pillow",
+]
+
+[project.optional-dependencies]
+# frozen figure code in paper_figs_apr2026/ (scripts/make_paper_figs.py)
+figures = ["PyYAML", "networkx", "plotly", "ipdb"]
+
+[tool.setuptools]
+packages = ["pfs"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+extend-exclude = ["paper_figs_apr2026"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "I"]

@@ -1,0 +1,15 @@
+{
+  "N": 5,
+  "central_time_s": 1354.6459695700323,
+  "agent_time_total_s": 14.792122071958147,
+  "agent_time_per_agent_s": 2.9584244143916294,
+  "central_nlp_calls": 37,
+  "landing_times_s": {
+    "0": 26.0,
+    "1": 24.0,
+    "2": 22.0,
+    "3": 20.0,
+    "4": 18.0
+  },
+  "agent_min_pairwise_dist": 0.6000081284249629
+}

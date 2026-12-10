@@ -1,0 +1,16 @@
+# Environment that produced the paper's results (Python 3.10.12, Ubuntu 22.04).
+# IPOPT and MUMPS ship inside the casadi wheel. Other versions run, but bit-for-bit agreement
+# with data/archive_apr2026 has only been verified with exactly these versions.
+casadi==3.7.0
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.6
+cvxpy==1.7.3
+osqp==1.0.4
+pillow==11.3.0
+
+# Needed only by the frozen figure code in paper_figs_apr2026/ (scripts/make_paper_figs.py)
+PyYAML==6.0.3
+networkx==3.3
+plotly==6.3.0
+ipdb==0.13.13

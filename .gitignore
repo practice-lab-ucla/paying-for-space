@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Generated outputs that are large or machine-specific.
+# Committed reference outputs: results/analysis/, results/scalability/, results/verification/
+results/mc/
+results/nominal/
+results/paper_figs/
+results/logs/
+results/**/planner_plots/
+*.gif
