@@ -11,10 +11,11 @@ venv/
 .DS_Store
 
 # Generated outputs that are large or machine-specific.
-# Committed reference outputs: results/analysis/, results/scalability/, results/verification/
+# Committed reference outputs: results/analysis/
 results/mc/
 results/nominal/
 results/paper_figs/
 results/logs/
 results/**/planner_plots/
 *.gif
+results/scalability/
